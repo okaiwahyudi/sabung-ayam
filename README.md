@@ -36,4 +36,4 @@ Game mencari versi baru di halaman ini, mengunduhnya sendiri, lalu memasangnya s
 
 Simpanan permainan ada di komputermu sendiri, di `%APPDATA%\Sabung Ayam`.
 
-Dibuat oleh OKAI dengan [Godot Engine](https://godotengine.org).
+Data cuaca dari [Open-Meteo](https://open-meteo.com), perkiraan lokasi dari [GeoJS](https://www.geojs.io). Dibuat oleh OKAI dengan [Godot Engine](https://godotengine.org).
