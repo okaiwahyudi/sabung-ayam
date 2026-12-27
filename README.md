@@ -4,7 +4,7 @@
 
 Pelihara ayam di jendela kecil sambil komputermu dipakai kerja. Beri makan, latih, ternakkan, lalu bawa tanding dari kampung sampai liga nasional. Gambarnya kartun, tanpa darah, dan koinnya hanya koin di dalam game.
 
-[**Unduh untuk Windows**](https://github.com/okaiwahyudi/sabung-ayam/releases/latest) (gratis, 240 MB)
+[**Unduh untuk Windows**](https://github.com/okaiwahyudi/sabung-ayam/releases/latest) (gratis, 237 MB)
 
 | Kandang | Tanding | Jurus | Buku Ayam |
 |---|---|---|---|
@@ -12,11 +12,12 @@ Pelihara ayam di jendela kecil sambil komputermu dipakai kerja. Beri makan, lati
 
 ## Cara main pertama kali
 
-1. Unduh `Sabung-Ayam-….zip` dari [halaman unduhan](https://github.com/okaiwahyudi/sabung-ayam/releases/latest).
-2. Klik kanan zip-nya, pilih **Extract All**, lalu simpan foldernya di tempat biasa, misalnya di Documents. Jangan dibuka langsung dari dalam zip.
-3. Buka **Sabung Ayam.exe**. Tidak perlu dipasang.
+1. Unduh `Setup-Sabung-Ayam-….exe` dari [halaman unduhan](https://github.com/okaiwahyudi/sabung-ayam/releases/latest), lalu buka.
+2. Klik **Lanjut**, **Pasang**, lalu **Selesai**. Tidak perlu izin admin.
 
 Windows bisa menampilkan peringatan biru karena game ini belum ditandatangani secara digital. Klik **More info**, lalu **Run anyway**.
+
+Game memakai sekitar 313 MB sesudah terpasang. Untuk menghapusnya, buka Settings > Apps di Windows. Simpanan ayammu tidak ikut terhapus, kecuali kamu memilihnya.
 
 ## Isinya
 
